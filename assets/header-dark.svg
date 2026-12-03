@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200" fill="none">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#21262d" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0.96"/>
+      <stop offset="60%" stop-color="#0d1117" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e3b341"/>
+      <stop offset="55%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#58a6ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#e3b341" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="200" rx="10" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="799" height="199" rx="9.5" fill="url(#grid)" stroke="#30363d"/>
+  <rect x="1" y="1" width="798" height="198" rx="9" fill="url(#fade)"/>
+
+  <!-- Subtle right-side signal trace -->
+  <g opacity="0.85">
+    <path d="M 520 128 C 560 128, 575 78, 615 78 C 655 78, 665 142, 705 142 C 735 142, 750 96, 772 96" stroke="url(#waveGrad)" stroke-width="1.5" fill="none"/>
+    <path d="M 520 138 C 565 138, 585 96, 625 96 C 665 96, 675 150, 715 150 C 742 150, 755 112, 772 112" stroke="#30363d" stroke-width="1" fill="none"/>
+    <line x1="520" y1="112" x2="772" y2="112" stroke="#21262d" stroke-width="1" stroke-dasharray="3 4"/>
+    <circle cx="615" cy="78" r="2.5" fill="#58a6ff"/>
+    <circle cx="705" cy="142" r="2.5" fill="#e3b341"/>
+  </g>
+
+  <!-- Top bar -->
+  <circle cx="32" cy="30" r="3" fill="#3fb950"/>
+  <text x="44" y="34" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.08em">AI EVALUATION · AGENT SAFETY · SYSTEMS</text>
+  <text x="768" y="34" text-anchor="end" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.06em">LUBBOCK, TX</text>
+
+  <line x1="28" y1="48" x2="772" y2="48" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Main headline -->
+  <text x="28" y="96" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="600" letter-spacing="-0.025em">Amar Kushwaha</text>
+
+  <!-- Subhead -->
+  <text x="28" y="124" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">I test whether AI systems do what they claim,</text>
+  <text x="28" y="144" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">and build the limits for when they don't.</text>
+
+  <!-- Bottom rule & credentials -->
+  <rect x="28" y="160" width="210" height="2" rx="1" fill="url(#accentLine)"/>
+  <text x="28" y="181" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">CS + Math @ Texas Tech (4.0) · ICPC Regional · 8x Hackathon Winner</text>
+</svg>
